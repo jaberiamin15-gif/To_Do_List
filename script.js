@@ -61,8 +61,7 @@ function render() {
         list.append(li)
 
         if (task.id === 1) {
-            const firstLi = list.firstChild.firstChild
-            firstLi.classList.add("done")
+            label.classList.add("done")
         }
         task.done ? label.classList.add("done") : label.classList.remove("done")
 
@@ -70,7 +69,7 @@ function render() {
             event.preventDefault()
             toggleTask(task.id)
             task.done = event.target.checked
-            task.done ? li.classList.add("done") : li.classList.remove("done")
+            task.done ? label.classList.add("done") : label.classList.remove("done")
             render()
         })
 
@@ -102,7 +101,7 @@ function render() {
     }
     else {
 
-        counter.textContent = "all done!"
+        counter.textContent = "All done! 🤖"
     }
 
 }

@@ -18,12 +18,13 @@ body {
     display: flex;
     flex-direction: column;
     background-color: white;
+    margin: 50px;
     min-width: 480px;
     min-height: auto;
     padding: 28px;
     gap:8px;
     border-radius: 16px;
-    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
 .todo-form{
@@ -39,12 +40,26 @@ body {
     flex: 1;
 }
 
+.todo-form input::placeholder{
+    font-size: 15px;
+}
+
+.todo-form input:focus{
+    border:solid black;
+    outline: none;
+}
+
 .todo-form button {
     background-color: #4f46e5;
     color: white;
     padding: 5px 20px;
     border: none;
     border-radius: 10px;
+}
+
+.todo-form button:hover{
+    background-color: #4338ca;
+    cursor: pointer;
 }
 
 .todo-list{
@@ -55,6 +70,7 @@ body {
 }
 
 .todo-list li{
+    position: relative;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -63,22 +79,39 @@ body {
     border-radius: 10px;
 }
 
+.todo-list span{
+    padding: 0px 10px;
+}
+
+.todo-list input{
+    height: 20px;
+    width: 16px;
+}
+
 .done {
     text-decoration: line-through;
     color: #64748b;
 }
 
 .delete{
-    position: relative;
-    text-decoration: none;
-    display: flex;
-    flex-direction: row;
+    position: absolute;
     background: none;
     border:  none;
+    font-size: 25px;
     color: #ef4444;
+    left: 92%;
+    top: 20%;
 }
 
+.delete:hover{
+    cursor: pointer;
+    color: #c90d0d;
+
+}
+
+
 .empty , .counter {
+    margin-top: 10px;
     font-size: 14px;
     color:#737373
 }
