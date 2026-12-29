@@ -48,14 +48,15 @@ function render() {
         const checkboxs = document.createElement("input")
         const deletebutton = document.createElement("button")
         checkboxs.type = "checkbox"
+        deletebutton.classList.add("delete")
 
         checkboxs.checked = task.done
 
         label.textContent = task.text
         deletebutton.textContent = "×"
 
-        li.append(label)
         li.append(checkboxs)
+        li.append(label)
         li.append(deletebutton)
         list.append(li)
 
@@ -92,7 +93,7 @@ function render() {
     })
     if (remaining > 0) {
         emptyMessage.hidden = true
-        remaining === 1 ? counter.textContent = `${remaining} task` : counter.textContent = `${remaining} tasks`
+        remaining === 1 ? counter.textContent = `${remaining} task left` : counter.textContent = `${remaining} tasks left`
     }
     else if (tasks.length === 0) {
         counter.textContent = ""

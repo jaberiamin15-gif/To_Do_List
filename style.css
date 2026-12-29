@@ -1,9 +1,83 @@
-*{box-sizing: border-box }
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px; 
+}
 
-body { font-family: sans-serif; }
+body { 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+    background-color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
 
+.app{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    min-width: 480px;
+    min-height: auto;
+    padding: 28px;
+    gap:8px;
+    border-radius: 16px;
+    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.todo-form{
+    position: relative;
+    display: flex;
+    gap: 8px;
+}
+
+.todo-form input{
+    border: 1px solid rgba(229, 229, 229, 1);
+    padding: 12px 12px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.todo-form button {
+    background-color: #4f46e5;
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.todo-list{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.todo-list li{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid #e2e8f0;
+    padding: 12px 14px;
+    border-radius: 10px;
+}
 
 .done {
     text-decoration: line-through;
     color: #64748b;
+}
+
+.delete{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    background: none;
+    border:  none;
+    color: #ef4444;
+}
+
+.empty , .counter {
+    font-size: 14px;
+    color:#737373
 }
