@@ -61,10 +61,10 @@ function render() {
         list.append(li)
 
         if (task.id === 1) {
-            const firstLi = list.firstChild
+            const firstLi = list.firstChild.firstChild
             firstLi.classList.add("done")
         }
-        task.done ? li.classList.add("done") : li.classList.remove("done")
+        task.done ? label.classList.add("done") : label.classList.remove("done")
 
         checkboxs.addEventListener("change", (event) => {
             event.preventDefault()
