@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <h1>My Todo List</h1>
+        <form id="todo-form" class="todo-form">
+            <input id="todo-input" type="text" placeholder="What needs to be done?" autocomplete="off"  />
+            <button type="submit">Add</button>
+        </form>
+        <ul id="todo-list" class="todo-list"></ul>
+        <p id="empty-message" class="empty" hidden>
+            Nothing to do. Enjoy your day!
+        </p>
+        <p id="counter" class="counter"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

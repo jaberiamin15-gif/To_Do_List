@@ -1,0 +1,9 @@
+*{box-sizing: border-box }
+
+body { font-family: sans-serif; }
+
+
+.done {
+    text-decoration: line-through;
+    color: #64748b;
+}
