@@ -1,10 +1,9 @@
-// ---------- Elements ---------
 const form = document.querySelector('#todo-form')
 const input = document.querySelector('#todo-input')
 const list = document.querySelector('#todo-list')
 const emptyMessage = document.querySelector('#empty-message')
 const counter = document.querySelector('#counter')
-// ---------- State: the single source of truth ---------
+
 
 let tasks = [
     { id: 1, text: 'Learn JavaScript', done: true },
@@ -12,7 +11,7 @@ let tasks = [
     { id: 3, text: 'Have fun with React', done: false },
 ]
 
-// ---------- Actions: change the state, then render ---------
+
 
 function addTask(text) {
     let nextId = tasks.length
@@ -38,7 +37,6 @@ function deleteTask(id) {
         }
     })
 }
-// ---------- Render: build the whole UI from the state ---------
 
 function render() {
     list.innerHTML = ''
@@ -106,7 +104,6 @@ function render() {
 
 }
 
-// ---------- Events ---------
 
 form.addEventListener('submit', (event) => {
     event.preventDefault()
@@ -117,5 +114,4 @@ form.addEventListener('submit', (event) => {
     addTask(text)
 })
 
-// ---------- First render ---------
 render()
